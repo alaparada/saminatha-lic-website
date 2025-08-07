@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LIC Consultant - Expert Life Insurance Solutions | Official LIC Agent</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <h2>SAMINATHAN P</h2>
+                    <span class="logo-subtitle">LIC Consultant</span>
+                </div>
+                <div class="nav-menu" id="navMenu">
+                    <ul>
+                        <li><a href="#home" class="nav-link">Home</a></li>
+                        <li><a href="#about" class="nav-link">About</a></li>
+                        <li><a href="#policies" class="nav-link">Policies</a></li>
+                        <li><a href="#services" class="nav-link">Services</a></li>
+                        <li><a href="#contact" class="nav-link">Contact</a></li>
+                    </ul>
+                </div>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background"></div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span>✓ Certified LIC Agent</span>
+                </div>
+                <h1>A Smart Investment Today, for a Secured Future Tomorrow</h1>
+                <p class="hero-subtitle">Expert guidance for all your Life Insurance Corporation needs. Get personalized policy recommendations, claims assistance, and comprehensive insurance solutions with India's most trusted insurance company.</p>
+                <div class="hero-cta">
+                    <button class="btn btn--primary btn--lg cta-button" onclick="scrollToSection('contact')">
+                        <span>Get Free Consultation</span>
+                        <i class="btn-icon">→</i>
+                    </button>
+                    <a href="tel:+91-9790007283" class="btn btn--secondary btn--lg cta-button">
+                        <span>Call Now: +91-97900-07283</span>
+                        <i class="btn-icon">📞</i>                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div class="hero-stat">
+                        <span class="stat-number" data-target="25">0</span>
+                        <span class="stat-label">Years Experience</span>
+                    </div>
+                    <div class="hero-stat">
+                        <span class="stat-number" data-target="3000">0</span>
+                        <span class="stat-label">Happy Clients</span>
+                    </div>
+                    <div class="hero-stat">
+                        <span class="stat-number" data-target="5000">0</span>
+                        <span class="stat-label">Policies Sold</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">About Your LIC Expert</h2>
+                <p class="section-subtitle">Trusted partner for comprehensive life insurance solutions</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <div class="about-highlight">
+                        <h3>Professional Experience & Credentials</h3>
+                        <p>With over 25 years of experience in the insurance industry, I am a certified LIC consultant dedicated to helping individuals and families secure their financial future through comprehensive life insurance solutions.</p>
+                    </div>
+                    
+                    <div class="credentials">
+                        <div class="credential-item">
+                            <div class="credential-icon">✓</div>
+                            <div class="credential-content">
+                                <h4>Certified LIC Agent</h4>
+                                <p>Licensed and authorized LIC representative</p>
+                            </div>
+                        </div>
+                        <div class="credential-item">
+                            <div class="credential-icon">✓</div>
+                            <div class="credential-content">
+                                <h4>3000+ Satisfied Clients</h4>
+                                <p>Successfully served families across the region</p>
+                            </div>
+                        </div>
+                        <div class="credential-item">
+                            <div class="credential-icon">✓</div>
+                            <div class="credential-content">
+                                <h4>Claims Settlement Expert</h4>
+                                <p>Specialized in fast-track claim processing</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-card">
+                        <div class="stat-icon">📊</div>
+                        <h3 class="counter" data-target="25">0</h3>
+                        <p>Years Experience</p>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">👥</div>
+                        <h3 class="counter" data-target="3000">0</h3>
+                        <p>Happy Clients</p>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">💰</div>
+                        <h3 class="counter" data-target="500">0</h3>
+                        <p>Crore+ Coverage</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our Services</h2>
+                <p class="section-subtitle">Comprehensive LIC solutions for all your insurance needs</p>
+            </div>
+            <div class="services-grid" id="servicesGrid">
+                <!-- Services will be populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Policies Section -->
+    <section id="policies" class="policies">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Featured LIC Policies</h2>
+                <p class="section-subtitle">Explore our popular LIC policies designed to meet diverse financial goals</p>
+            </div>
+            
+            <!-- Policy Distribution Chart -->
+        
+            
+            <div class="policies-grid" id="policiesGrid">
+                <!-- Policies will be populated by JavaScript -->
+            </div>
+            
+            <div class="policies-cta">
+                <button class="btn btn--primary btn--lg" onclick="scrollToSection('contact')">
+                    Compare All Policies
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section id="benefits" class="benefits">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Why Choose Us?</h2>
+                <p class="section-subtitle">Your trusted partner for LIC insurance solutions</p>
+            </div>
+            <div class="benefits-grid" id="benefitsGrid">
+                <!-- Benefits will be populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+ <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="section-subtitle">Ready to secure your future? Let's discuss your insurance needs</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Contact Information</h3>
+                    <div class="contact-cards">
+                        <div class="info-card">
+                            <div class="info-icon">📞</div>
+                            <div class="info-details">
+                                <h4>Phone</h4>
+                                <p><a href="tel:+91-9790007283">+91-97900-07283</a></p>
+                            </div>
+                        </div>
+                        <div class="info-card">
+                            <div class="info-icon">✉️</div>
+                            <div class="info-details">
+                                <h4>Email</h4>
+                                <p><a href="mailto:lic.saminathan@gmail.com">lic.saminathan@gmail.com</a></p>
+                            </div>
+                        </div>
+                        <div class="info-card">
+                            <div class="info-icon">📍</div>
+                            <div class="info-details">
+                                <h4>Office Address</h4>
+                                <p>3/211 Santhi viyalaya bus stop<br>Cheyur Road, Avinashi<br>Tamil Nadu - 641654</p>
+                            </div>
+                        </div>
+                        <div class="info-card">
+                            <div class="info-icon">🕒</div>
+                            <div class="info-details">
+                                <h4>Business Hours</h4>
+                                <p>Monday - Saturday<br>9:00 AM - 6:00 PM</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form-wrapper">
+                    <h3>Send Us a Message</h3>
+                    <form class="contact-form" id="contactForm" action="https://formspree.io/f/mldlojql"
+                        method="POST">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name" class="form-label">Full Name *</label>
+                                <input type="text" id="name" name="name" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone" class="form-label">Phone Number *</label>
+                                <input type="tel" id="phone" name="phone" class="form-control" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="email" class="form-label">Email Address</label>
+                            <input type="email" id="email" name="email" class="form-control">
+                        </div>
+                        <div class="form-group">
+                            <label for="interest" class="form-label">Policy Interest</label>
+                            <select id="interest" name="interest" class="form-control">
+                                <option value="">Select Policy Type</option>
+                                <option value="term">Term Insurance</option>
+                                <option value="endowment">Endowment Plan</option>
+                                <option value="ulip">ULIP</option>
+                                <option value="pension">Pension Plan</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message" class="form-label">Message</label>
+                            <textarea id="message" name="message" class="form-control" rows="4" placeholder="Tell us about your insurance needs..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn--primary btn--full-width">
+                            <span>Send Message</span>
+                            <i class="btn-icon">→</i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>LIC Consultant</h3>
+                    <p>our trusted partner for comprehensive life insurance solutions in Avinashi, Tamil Nadu. Licensed LIC representative committed to securing your family's financial future with India's most trusted insurance company.</p>
+                    <div class="footer-badges">
+                        <span class="footer-badge">✓ Licensed Agent</span>
+                        <span class="footer-badge">✓25+ Years Experience</span>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#policies">Policies</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>LIC Services</h4>
+                    <ul>
+                        <li>Policy Consultation</li>
+                        <li>Claims Assistance</li>
+                        <li>Portfolio Review</li>
+                        <li>New Applications</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <div class="footer-contact">
+                        <p>📞 <a href="tel:+91-9790007283">+91-97900-07283</a></p>
+                        <p>✉️ <a href="mailto:lic.saminathan@gmail.com">lic.saminathan@gmail.com</a></p>
+                        <p>📍 Avinashi, Tamil Nadu</p>
+                        <p>🕒 Mon-Sat: 9AM-6PM</p>
+                    </div>
+                </div>
+            </div>
+<div class="footer-bottom">
+                <p>&copy; 2024 LIC Consultant. All rights reserved. | Licensed LIC Representative | Serving Avinashi & Tamil Nadu</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Policy Modal -->
+    <div class="modal hidden" id="policyModal">
+        <div class="modal-backdrop"></div>
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose">&times;</button>
+            <div id="modalBody">
+                <!-- Modal content will be populated by JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Loading Spinner -->
+    <div class="loading-spinner hidden" id="loadingSpinner">
+        <div class="spinner"></div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
